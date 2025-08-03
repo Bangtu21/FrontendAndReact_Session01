@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const res = {
+            data: {
+                id: 1,
+                tittle: "Destructuring in JavaScript",
+                author: {
+                    name: "Dev",
+                    email: "Dev@gmail.com",
+                }
+            }
+        };
+
+        const{tittle, author} = res.data;
+        const{name: authorName, email: authorEmail} = author;
+
+        console.log(`Tittle: ${tittle}`);
+        console.log(`Name: ${authorName}`);
+        console.log(`Email: ${authorEmail}`);
+        
+        
+    </script>
+</body>
+</html>

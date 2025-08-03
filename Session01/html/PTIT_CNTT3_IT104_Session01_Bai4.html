@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function checkNumber(value){
+            if(isNaN(value)){
+                console.log(`Không phải số`);
+                return;
+            }
+            if(value % 2 == 0){
+                console.log(`Số ${value} là số chẵn`);
+            }else{
+                console.log(`Số ${value} là số lẻ`);
+            }
+        }
+
+        checkNumber("abc");
+        checkNumber(10);
+        checkNumber(11);
+    </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const a = 5;
+        const arr = [1,2,3];
+
+        a = 10; // nếu thay a = 10 thì sẽ BỊ LỖI vì a sử dụng biến const không cho phép gắn giá trị mới của a
+        arr.push(4); // vì thêm một phần tử mới vào không thay đổi nội dung trong mảng nên KHÔNG BỊ LỖI
+
+        console.log(`${a}`);
+        console.log(`${arr}`);
+    </script>
+</body>
+</html>
